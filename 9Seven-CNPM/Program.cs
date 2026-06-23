@@ -10,6 +10,10 @@ builder.Services.AddControllersWithViews();
 builder.Services.AddScoped<IQrCodeService, QrCodeService>();
 builder.Services.AddScoped<IPaymentService, PaymentService>();
 
+// Register employee and shift services
+builder.Services.AddScoped<IEmployeeService, EmployeeService>();
+builder.Services.AddScoped<IShiftService, ShiftService>();
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
